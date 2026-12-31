@@ -2,16 +2,16 @@
   {
     "id": 1,
     "name": "ရိုးရိုးကြယ်နီ",
-    "buyPrice": 4600,
-    "salePrice": 5000,
+    "buyPrice": 4800,
+    "salePrice": 5200,
     "initialStock": 10,
     "remainingStock": 10
   },
   {
     "id": 2,
     "name": "ရှယ်ကြယ်နီ",
-    "buyPrice": 6050,
-    "salePrice": 6300,
+    "buyPrice": 6550,
+    "salePrice": 6800,
     "initialStock": 50,
     "remainingStock": 50
   },
@@ -26,8 +26,8 @@
   {
     "id": 4,
     "name": "ဆင်ဆင်",
-    "buyPrice": 5400,
-    "salePrice": 5700,
+    "buyPrice": 6000,
+    "salePrice": 6500,
     "initialStock": 5,
     "remainingStock": 5
   },
@@ -81,20 +81,20 @@
   },
   {
     "id":11,
-    "name": "ရိုး_ငွေကြယ်မင်း",
-    "buyPrice": 4300,
-    "salePrice": 4500,
+    "name": "ငွေနဂါးရှယ်",
+    "buyPrice": 6200,
+    "salePrice": 6500,
     "initialStock": 0,
     "remainingStock": 0
 
   },
   {
     "id":12,
-    "name": "ရှယ်_ငွေကြယ်မင်း",
-    "buyPrice": 4750,
-    "salePrice": 5000,
-    "initialStock": 0,
-    "remainingStock":0
+    "name": "မြ",
+    "buyPrice": 5400,
+    "salePrice": 6000,
+    "initialStock":10,
+    "remainingStock":10
 
   },
   {
@@ -126,8 +126,8 @@
   {
     "id": 16,
     "name": "Napoli",
-    "buyPrice":1140 ,
-    "salePrice": 1900,
+    "buyPrice":2000 ,
+    "salePrice": 2300,
     "initialStock": 80,
     "remainingStock": 80
   },
@@ -142,8 +142,8 @@
   {
     "id": 18,
     "name": "M7_ဝါ",
-    "buyPrice": 4500,
-    "salePrice": 4700,
+    "buyPrice": 5750,
+    "salePrice": 6000,
     "initialStock": 80,
     "remainingStock": 80
   },
@@ -152,8 +152,8 @@
     "name": "W_ဝါ",
     "buyPrice": 4000,
     "salePrice": 5000,
-    "initialStock": 20,
-    "remainingStock": 20
+    "initialStock": 30,
+    "remainingStock": 30
   },
   {
     "id": 20,
@@ -162,7 +162,16 @@
     "salePrice": 3000,
     "initialStock": 30,
     "remainingStock": 30
-  }
+  },
+  {
+    "id":11,
+    "name": "ငွေနဂါးမဲ",
+    "buyPrice": 18000,
+    "salePrice": 19500,
+    "initialStock": 2,
+    "remainingStock": 2
+
+  },
 
 
 ]
